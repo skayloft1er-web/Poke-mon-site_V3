@@ -1,0 +1,354 @@
+.draco{
+    background-color: rgb(254, 185, 45);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(24, 135, 83);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.draco:hover{
+    background-color: rgb(103, 142, 97);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(171, 122, 181);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+
+.tyra{
+    background-color: rgb(131, 179, 136);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(79, 153, 210);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.tyra:hover{
+    background-color: rgb(162, 168, 121);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(129, 94, 147);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.drat{
+    background-color: rgb(71, 167, 219);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(144, 39, 39);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.drat:hover{
+    background-color: rgb(170, 231, 96);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(212, 80, 60);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.méta{
+    background-color: rgb(106, 135, 209);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(182, 182, 182);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.méta:hover{
+    background-color: rgb(223, 223, 223);
+    border-radius: 25px;
+    display: inline-flex;
+    color: goldenrod;
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.carcha{
+    background-color: rgb(99, 34, 229);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(255, 72, 72);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.carcha:hover{
+    background-color: rgb(99, 99, 127);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(255, 173, 80);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.trio{
+    background-color: rgb(70, 31, 29);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(40, 67, 189);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.trio:hover{
+    background-color: rgb(58, 31, 57);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(58, 106, 63);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.muplo{
+    background-color: rgb(214, 203, 235);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(186, 153, 244);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.muplo:hover{
+    background-color: rgb(248, 231, 180);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(255, 187, 187);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.ekaï{
+    background-color: rgb(152, 151, 138);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(255, 255, 106);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.ekaï:hover{
+    background-color: rgb(158, 255, 106);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(255, 152, 229);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.lans{
+    background-color: rgb(47, 230, 230);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(205, 59, 59);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.lans:hover{
+    background-color: rgb(39, 167, 167);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(230, 255, 41);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.frigo{
+    background-color: rgb(54, 78, 120);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(124, 221, 212);
+    text-decoration: none;
+    padding: 5px;
+    margin: 5px;
+    transition: 0.5s;
+}
+.frigo:hover{
+    background-color: rgb(87, 140, 156);
+    border-radius: 25px;
+    display: inline-flex;
+    color: rgb(96, 195, 167);
+    text-decoration: none;
+    padding: 7px;
+    margin: 5px;
+    transition: 0.5s;
+    /*tout les pokémons ci-dessus auront une interraction plus vivante avec une tr*/
+}
+section{
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+}
+.intro{
+    text-align: center;
+    color: rgb(1, 36, 10);
+    justify-content: center;
+}
+.expli{
+    text-align: center;
+    background-color: rgba(95, 89, 89, 0.296);
+    border-radius: 5px;
+    height: 150px;
+    margin-right: 40px;
+    margin-left: 40px;
+    text-align: left;
+    justify-content: center;
+    list-style: lower-greek;
+}
+li{
+    margin-top: 30px;
+}
+.header1{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+}
+body{
+    display: flex;
+    background-image: url(/wallpaperflare.com_wallpaper.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-size: 100vw;
+    background-attachment: scroll;
+    flex-direction: column;
+    background-color: rgb(95, 89, 89);
+    position: relative;
+    min-height: 100vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+main{
+    flex-grow: 1;
+}
+.pre{
+    background-color: rgba(95, 89, 89, 0.296);
+    border-radius: 5px;
+    height: 50px;
+    margin: 0px;
+    margin-right: 40px;
+    margin-left: 40px;
+    padding: 10px;
+    transition: 0.5s;
+}
+.footer{
+    background-attachment: fixed;
+    background-color: rgba(31, 32, 32, 0.226);
+    position: absolute; bottom: 0; left: 0; right: 0;
+    color: rgb(253, 225, 147);
+}
+.pre:hover{
+    color: rgb(241, 194, 100);
+    border-radius: 20px;
+    padding: 20px;
+    transition: 0.7s;
+    
+}
+p{
+    transition: 0.5s;
+}
+.link-spe /*les lien spéciaux auront un dégradé de couleur*/{
+    display: inline-block;
+    background: linear-gradient(to left, rgb(228, 77, 112), rgb(246, 157, 84));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: 0.5s;
+}
+.link-spe:hover{
+    display: inline-block;
+    background: linear-gradient(to right, rgb(228, 220, 77), rgb(92, 246, 84));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: 0.5s; 
+}
+@media screen and (max-width : 1080px) /*le media screen servira à changer de fond d'écran selon la taile de l'appareil de l'utilisateur*/{
+    body{
+        flex-wrap: wrap;
+        flex-direction:row ;
+        background-image: url(/video_game-pokémon_omega_ruby_and_alpha_sapphire-rayquaza_pokémon-zinnia_pokémon-may_pokémon-salamence_pokémon-whismur_pokemon-mega_evolution_pokémon-mega_rayquaza_pokémon-mega_salamence_pokémon-1113327.jpeg);
+        background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-size: 100vw;
+    background-attachment: scroll;
+    flex-direction: column;
+    background-color: rgb(95, 89, 89);
+    position: relative;
+    min-height: 100vh;
+    }
+    .pseudo{
+        flex-wrap: wrap;
+    }
+    .pre{
+        color: rgb(196, 130, 86);
+    }
+    .expli{
+        color: rgb(243, 199, 78);
+    }
+    .intro{
+        color: rgb(87, 138, 87);
+    }
+}
+@media screen and (min-width : 1440px) {
+    body{
+        background-image: url(/wallpaperflare.com_wallpaper.jpg);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+        background-size: 100vw;
+        background-attachment: scroll;
+        flex-direction: column;
+        background-color: rgb(95, 89, 89);
+        position: relative;
+        min-height: 100vh;
+    }
+}
+@media screen and (min-width : 3440px) {
+    body{
+        background-image: url(/1046496.png);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+        background-size: 100vw;
+        background-attachment: scroll;
+        flex-direction: column;
+        background-color: rgb(95, 89, 89);
+        position: relative;
+        min-height: 100vh;
+    }
+}
